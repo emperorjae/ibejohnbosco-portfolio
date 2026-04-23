@@ -1,0 +1,356 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Open Sans", sans-serif;
+    font-size: 2rem;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    font-size: 1.3rem
+}
+
+a,li {
+    text-decoration: none;
+    list-style: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    width: 100%;
+    height: 4.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0,0.2);
+    background-color: blueviolet;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header nav {
+    width: 100%;
+    height: 100%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+ul.desktop-links a {
+    color:gold ;
+}
+
+header nav> ul.desktop-links {
+    display: none;
+}
+
+.logo {
+    font-style: italic;
+    color:goldenrod;
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+
+.mobile ul {
+    position: absolute;
+    right: calc(-11%/2);
+    top: 100%;
+    background-color: #f6f6f6;
+    border-left: 1px solid rgba(0, 0, 0,0.1);
+    border-right: 1px solid rgba(0, 0, 0,0.1);
+    border-bottom: 1px solid rgba(0, 0, 0,0.1);
+    width: 60%;
+    min-height: calc(100vh - 4.5rem);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.mobile button{
+    font-size: 1.2rem;
+}
+/* hero section */
+.hero {
+    width: 100%;
+    min-height: calc(100vh - 4.5rem);
+    background-image: url(../images/profile.jpg);
+    background-size: cover;
+    background-position: center;
+    position:relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0,0.2);
+    z-index: 2;
+}
+
+.hero h1 {
+     color: #f6f6f6;
+    z-index: 5;
+}
+
+.hero p {
+    color:#FFF6F6 ;
+    z-index: 4;
+}
+
+.hero a {
+    border: 1px solid black;
+    background-color:blue;
+    padding:0.5rem;
+    border-radius: 0.5rem;
+    color:white;
+    z-index: 3;
+}
+.about {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap:1rem;
+    padding-top: 0.5rem;
+    text-align: center;
+    background-color: #F3F4F6;
+}
+
+.text-container h2 {
+    margin:1rem;
+    text-align: center;
+}
+.text-container p {
+    text-align: justify;
+}
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+}
+/* for skills */
+.skills {
+    padding: 2rem;
+    text-align: center;
+}
+
+.skills-container {
+    display: grid;
+    margin-top: 1rem;
+    grid-template-columns: 1fr;
+    grid-template-rows:repeat(2,1fr);
+    font-size: 2rem;
+    gap: 1rem;
+}
+
+.skills-container :hover {
+    color: #6367FF;
+    background-color:#F5F3FF;
+    
+}
+.skills-item {
+    background-color: #f6f6f6;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding-left: 0.5rem;
+}
+
+.icon {
+    font-size: 1rem;
+    color: #666;
+}
+/* for projects */
+.project-me h2 {
+    text-align: center;
+    margin: 0.8rem;
+    
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+div.project1 {
+    width: 100%;
+    background: #fff;
+    border: 1px solid black;
+    overflow: hidden;
+}
+
+.project-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.project-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    padding: 0.5rem;
+}
+
+.project-title {
+    font-size: 1rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.project-desc {
+    font-size: 0.9rem;
+    margin: 0 0 1rem 0;
+}
+
+/* for contacts */
+.contact-heading{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 2rem;
+    gap: 0.3rem;
+    font-size: 1rem;
+}
+
+.form-grid {
+    display:grid ;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: 1fr;
+    margin-left: 1rem;
+    gap: 1.5rem;
+}
+
+.form-grid form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.5rem;
+}
+
+form .label input {
+    border: 2px solid rgba(0, 0, 0,0.5);
+    padding:0.5rem 0.5rem;
+}
+
+input:focus,
+textarea:focus {
+    background-color:#F5F3FF;
+}
+
+form .comment textarea {
+    border: 2px solid rgba(0, 0, 0,0.7);
+    padding-top: 1rem;
+    padding-left: 0.5rem ;
+}
+
+form button {
+    padding: 0.5rem 2rem;
+   background-color: #4f46e5;
+   color: #f6f6f6;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    margin: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #18181B;
+    color: #E5E7EB;
+    text-align: center;
+
+}
+/* screen sizes 768px and above */
+@media (min-width:768px) {
+    .hero p {
+    font-size:1.3rem;
+    color:#FFF6F6;
+}
+    .hero a {
+    border: 1px solid black;
+    background-color:#6367FF;
+    font-size: 1.3rem;
+    padding:0.5rem;
+    border-radius:0.5rem;
+    color:#f6f6f6;
+}
+    .about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 1rem;
+    align-items: center;
+    margin-top: 3rem;
+    align-items: stretch;
+}
+
+    .image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+    .skills-container {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows:1fr;
+}
+
+}
+/* screen sizes 1024px and above */
+@media (min-width:1024px) {
+    header nav> ul.desktop-links {
+    display: flex;
+    justify-content: center;
+    gap:1rem ;
+}
+    
+    .mobile {
+    display: none;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    grid-template-rows: repeat(2,1fr);
+    gap: 1.5rem;
+}
+
+.project-content> p {
+    font-size:1rem;
+}
+
+.contact-heading {
+    margin:4rem;
+}
+}
+
+
+
+
+
+
